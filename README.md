@@ -1,7 +1,8 @@
-**EXP 3 - Delhi Air Quality Analysis**
+## EXP 3 - Delhi Air Quality Analysis
+## Name : Sowmiya R
+## Reg No: 212225040420
 
 **Aim**
-
 
 To compare air quality parameters in Delhi across different stations and analyze the relationship between pollutants (e.g., PM2.5 and NO₂) using scatter plots and correlation analysis.
 
@@ -26,11 +27,6 @@ To compare air quality parameters in Delhi across different stations and analyze
 
 
 **Program**
-
-**Name : Sowmiya R**
-
-**Reg No: 212225040420**
-
 
 # Q1. Load the dataset and perform preprocessing
 ```
